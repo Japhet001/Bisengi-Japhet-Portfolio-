@@ -1,0 +1,128 @@
+{
+  "main": {
+    "name": "Bisengi Japhet",
+    "occupation": " Full Stack Engineer (MERN/SERN)",
+    "description": "Show Me Your Frontend, I'll tell you your Backend",
+    "image": "profilepic.jpg",
+    "bio": "I am a fullstack web developer using NodeJs Reactjs Js HTML CSS & Database (MSSQL MySQL). I’m currently learning Python",
+    "contactmessage": "I’m looking to collaborate on web development and help fellow to understand much better than I have understood.",
+    "email": "bossbisengi@gmail.com",
+    "phone": "+254114003304",
+    "address": {
+      "street": "Kutus, Kirinyaga",
+      "city": "Nairobi",
+      "state": "Embakasi East",
+      "zip": "00521"
+    },
+    "website": "https://bisengi-japhet.tiiny.site",
+    "resumedownload": "https://bisengi-japhet.tiiny.site",
+    "social": [
+      {
+        "name": "X (Twitter)",
+        "url": "https://x.com/bisengibossman?t=mJMt2MBIwLma1QObQY0fZg&s=09",
+        "className": "fa fa-x-twitter"
+      },
+      {
+        "name": "facebook",
+        "url": "https://www.facebook.com/ferrum.bossman",
+        "className": "fa fa-facebook"
+      },
+      {
+        "name": "linkedin",
+        "url": "https://www.linkedin.com/in/bisengi-japhet-897b31288/",
+        "className": "fa fa-linkedin"
+      },
+      {
+        "name": "instagram",
+        "url": "https://www.instagram.com/l.i.f.e._.o.f._.bossman/",
+        "className": "fa fa-instagram"
+      },
+      {
+        "name": "github",
+        "url": "https://github.com/Japhet001",
+        "className": "fa fa-github"
+      }
+    ]
+  },
+  "resume": {
+    "skillmessage": "My Programming Language Proficiency",
+    "education": [
+      {
+        "school": "Kirinyaga University",
+        "degree": "Bachelor's Degree, Software Engineering",
+        "graduated": "September 2025",
+        "description": "Graduated with Second Class Upper Honours"
+      }
+    ],
+    "work": [
+      {
+        "company": "Onfon Media",
+        "title": "Software Engineer Intern",
+        "years": "May 2024 - August 2024",
+        "description": "created customized software solutions for businesses."
+      },
+       {
+        "company": "The Jitu Company",
+        "title": "Software Engineer Attachee",
+        "years": "May 2023 - August 2023",
+        "description": "I contributed to software projects while promoting knowledge sharing within the tech team."
+      }
+    ],
+    "skills": [
+      {
+        "name": "ReactJs",
+        "level": "100%"
+      },
+      {
+        "name": "Python",
+        "level": "70%"
+      },
+      {
+        "name": "Git",
+        "level": "70%"
+      },
+      {
+        "name": "JavaScript",
+        "level": "99%"
+      },
+      {
+        "name": "Web Development",
+        "level": "95%"
+      }
+    ]
+  },
+  "portfolio": {
+    "projects": [
+      {
+        "title": "Online Learning Platform",
+        "category": "",
+        "image": "Educatia.jpg",
+        "url": "https://educatia-client.vercel.app/"
+      },
+      {
+        "title": "ideaZone (Web App)",
+        "category": "",
+        "image": "gmail.png",
+        "url": "https://instaclient-henna.vercel.app/"
+      },
+      {
+        "title": "Social Media App",
+        "category": "",
+        "image": "Educatia.jpg",
+        "url": "https://educatia-client.vercel.app/"
+      }
+    ]
+  },
+  "testimonials": {
+    "testimonials": [
+      {
+        "text": "Bisengi is absolutely excellent, his depth of knowledge & his mentorship really meant a lot to us... I would definitely recommend",
+        "user": "Otwoma Dennis"
+      },
+      {
+        "text": "Learning with Bisengi has been AWESOME, he makes learning React so easy and approachable, you'll finally feel like you know what's going on!",
+        "user": "Brian Otieno"
+      }
+    ]
+  }
+}
